@@ -1,0 +1,105 @@
+id,plot,species,status,x,y,elevation,forest_1860,first,last
+BOM15O40,15O,Pinus ponderosa,log,467025,4228427,2405,pinyon-juniper,1341,2004
+BOM16O12,16O,Pinus ponderosa,live,467001,4227989,2440,pinyon-juniper,1341,2004
+BOM16O14,16O,Pinus ponderosa,snag,467007,4227990,2440,pinyon-juniper,1341,2004
+BOM16O15,16O,Pinus ponderosa,snag,467008,4227992,2440,pinyon-juniper,1341,2004
+BOM16O29,16O,Pinus ponderosa,log,466996,4227980,2440,pinyon-juniper,1341,2004
+BOM16O30,16O,Pinus ponderosa,live,466998,4227981,2440,pinyon-juniper,1341,2004
+BOM16O40,16O,Pinus ponderosa,stump,467026,4228087,2440,pinyon-juniper,1341,2004
+BOM16O41,16O,Pinus ponderosa,log,466973,4227955,2440,pinyon-juniper,1341,2004
+BOM16O42,16O,Pinus edulis,snag,466978,4227956,2440,pinyon-juniper,1341,2004
+BOM16N16,16N,Pinus edulis,live,466494,4227990,2520,pinyon-juniper,1341,2004
+BOM16N41,16N,Pinus ponderosa,live,466500,4228086,2520,pinyon-juniper,1341,2004
+BOM16N42,16N,Pinus ponderosa,live,466501,4228086,2520,pinyon-juniper,1341,2004
+BOM16N43,16N,Pinus edulis,live,466497,4228107,2520,pinyon-juniper,1341,2004
+BOM16M03,16M,Pinus ponderosa,snag,465996,4227998,2532,ponderosa pine,1341,2004
+BOM16M17,16M,Pinus ponderosa,live,466012,4227996,2532,ponderosa pine,1341,2004
+BOM16M24,16M,Pinus ponderosa,stump,466019,4227998,2532,ponderosa pine,1341,2004
+BOM16M27,16M,Pinus ponderosa,stump,466019,4228009,2532,ponderosa pine,1341,2004
+BOM16M40,16M,Pinus ponderosa,snag,466032,4227996,2532,ponderosa pine,1341,2004
+BOM16M41,16M,Pinus ponderosa,log,466020,4228049,2532,ponderosa pine,1341,2004
+BOM16M42,16M,Pinus ponderosa,live,466038,4228075,2532,ponderosa pine,1341,2004
+BOM16M43,16M,Pinus ponderosa,live,466038,4228076,2532,ponderosa pine,1341,2004
+BOM16M44,16M,Pinus ponderosa,log,465956,4228063,2532,ponderosa pine,1341,2004
+BOM17N14,17N,Pinus edulis,live,466501,4227489,2550,pinyon-juniper,1341,2004
+BOM17N40,17N,Pinus ponderosa,stump,466550,4227583,2550,pinyon-juniper,1341,2004
+BOM17N41,17N,Pinus ponderosa,stump,466539,4227595,2550,pinyon-juniper,1341,2004
+BOM17N42,17N,Pinus ponderosa,live,466538,4227590,2550,pinyon-juniper,1341,2004
+BOM17N43,17N,Pinus ponderosa,log,466566,4227610,2550,pinyon-juniper,1341,2004
+BOM17M40,17M,Pinus ponderosa,log,466011,4227464,2578,ponderosa pine,1341,2004
+BOM17L11,17L,Pinus ponderosa,stump,465500,4227512,2608,ponderosa pine,1341,2004
+BOM17L21,17L,Pinus ponderosa,live,465507,4227486,2608,ponderosa pine,1341,2004
+BOM17L40,17L,Pinus ponderosa,log,465497,4227529,2608,ponderosa pine,1341,2004
+BOM17L41,17L,Pinus ponderosa,stump,465509,4227563,2608,ponderosa pine,1341,2004
+BOM17L42,17L,Pinus ponderosa,stump,465509,4227571,2608,ponderosa pine,1341,2004
+BOM17L43,17L,Pinus ponderosa,stump,465472,4227519,2608,ponderosa pine,1341,2004
+BOM17L44,17L,Pinus ponderosa,stump,465434,4227480,2608,ponderosa pine,1341,2004
+BOM17L45,17L,Pinus ponderosa,log,465424,4227444,2608,ponderosa pine,1341,2004
+BOM17K01,17K,Pinus ponderosa,stump,464998,4227503,2635,ponderosa pine,1341,2004
+BOM17K31,17K,Pinus ponderosa,stump,464993,4227476,2635,ponderosa pine,1341,2004
+BOM18L30,18L,Pinus ponderosa,stump,465490,4226991,2638,aspen-mixed conifer,1341,2004
+BOM18L40,18L,Pinus ponderosa,stump,465475,4227003,2638,aspen-mixed conifer,1341,2004
+BOM18L41,18L,Pinus ponderosa,stump,465515,4226993,2638,aspen-mixed conifer,1341,2004
+BOM18K23,18K,Juniperus osteosperma,stump,465018,4226989,2674,ponderosa pine,1341,2004
+BOM18K40,18K,Pinus ponderosa,stump,464970,4226981,2674,ponderosa pine,1341,2004
+BOM18K41,18K,Juniperus osteosperma,log,464956,4226893,2674,ponderosa pine,1341,2004
+BOM18K42,18K,Pinus ponderosa,stump,464958,4226862,2674,ponderosa pine,1341,2004
+BOM18J01,18J,Pinus ponderosa,stump,464497,4227002,2680,ponderosa pine,1341,2004
+BOM18J11,18J,Pinus ponderosa,live,464489,4227021,2680,ponderosa pine,1341,2004
+BOM18J14,18J,Pinus ponderosa,stump,464505,4227017,2680,ponderosa pine,1341,2004
+BOM18J16,18J,Pinus ponderosa,stump,464512,4227004,2680,ponderosa pine,1341,2004
+BOM18J41,18J,Pinus ponderosa,stump,464448,4227012,2680,ponderosa pine,1341,2004
+BOM18J42,18J,Pinus ponderosa,stump,464391,4227046,2680,ponderosa pine,1341,2004
+BOM18J43,18J,Pinus ponderosa,stump,464538,4227201,2680,ponderosa pine,1341,2004
+BOM17J40,17J,Pinus ponderosa,snag,464605,4227589,2698,ponderosa pine,1341,2004
+BOM17J41,17J,Pinus ponderosa,log,464625,4227714,2698,ponderosa pine,1341,2004
+BOM17J42,17J,Pinus ponderosa,log,464658,4227724,2698,ponderosa pine,1341,2004
+BOM17J43,17J,Pinus ponderosa,live,464675,4227724,2698,ponderosa pine,1341,2004
+BOM17J44,17J,Pinus ponderosa,live,464694,4227695,2698,ponderosa pine,1341,2004
+BOM17J45,17J,Pinus ponderosa,live,464694,4227698,2698,ponderosa pine,1341,2004
+BOM18I03,18I,Pinus ponderosa,live,464013,4226964,2748,ponderosa pine,1341,2004
+BOM18I06,18I,Pinus ponderosa,log,464000,4226970,2748,ponderosa pine,1341,2004
+BOM18I12,18I,Pinus ponderosa,stump,463990,4226958,2748,ponderosa pine,1341,2004
+BOM18I15,18I,Pinus ponderosa,stump,463982,4226950,2748,ponderosa pine,1341,2004
+BOM18I17,18I,Pinus ponderosa,stump,463989,4226947,2748,ponderosa pine,1341,2004
+BOM17I05,17I,Pinus ponderosa,log,464007,4227482,2820,mixed conifer,1341,2004
+BOM17I11,17I,Pseudotsuga menziesii,snag,463996,4227480,2820,mixed conifer,1341,2004
+BOM17I26,17I,Populus tremuloides,snag,463989,4227514,2820,mixed conifer,1341,2004
+BOM17I40,17I,Pinus ponderosa,snag,463986,4227480,2820,mixed conifer,1341,2004
+BOM17I41,17I,Pinus ponderosa,stump,463986,4227475,2820,mixed conifer,1341,2004
+BOM18H04,18H,Pinus ponderosa,live,463510,4226999,2876,mixed conifer,1341,2004
+BOM18H20,18H,Pinus ponderosa,snag,463493,4227008,2876,mixed conifer,1341,2004
+BOM18H40,18H,Pseudotsuga menziesii,log,463500,4226955,2876,mixed conifer,1341,2004
+BOM18H41,18H,Pseudotsuga menziesii,log,463500,4227040,2876,mixed conifer,1341,2004
+BOM18H42,18H,Pseudotsuga menziesii,snag,463500,4227045,2876,mixed conifer,1341,2004
+BOM17G15,17G,Populus tremuloides,log,462997,4227486,2938,mixed conifer,1341,2004
+BOM17G40,17G,Pseudotsuga menziesii,snag,462969,4227515,2938,mixed conifer,1341,2004
+BOM17G41,17G,Pseudotsuga menziesii,snag,462973,4227460,2938,mixed conifer,1341,2004
+BOM17G42,17G,Pseudotsuga menziesii,snag,463030,4227500,2938,mixed conifer,1341,2004
+BOM18G04,18G,Pseudotsuga menziesii,log,463018,4227002,2955,mixed conifer,1341,2004
+BOM18F19,18F,Pseudotsuga menziesii,log,462573,4227086,3061,mixed conifer,1341,2004
+BOM18F40,18F,Pseudotsuga menziesii,-999,462568,4227053,3061,mixed conifer,1341,2004
+BOM18F41,18F,Pseudotsuga menziesii,-999,462568,4227053,3061,mixed conifer,1341,2004
+BOM19E29,19E,Populus tremuloides,log,462003,4226496,3116,aspen-mixed conifer,1341,2004
+BOM18D13,18D,Populus tremuloides,live,461502,4226998,3142,spruce-fir,1341,2004
+BOM18D26,18D,Picea engelmannii,snag,461507,4226996,3142,spruce-fir,1341,2004
+BOM18D40,18D,Picea engelmannii,snag,461523,4227009,3142,spruce-fir,1341,2004
+BOM18D41,18D,Picea engelmannii,stump,461551,4226928,3142,spruce-fir,1341,2004
+BOM18C40,18C,Picea engelmannii,snag,460930,4227000,3162,aspen-mixed conifer,1341,2004
+BOM19C29,19C,Populus tremuloides,live,461003,4226487,3169,spruce-fir,1341,2004
+BOM19B02,19B,Picea engelmannii,live,460575,4226578,3204,aspen,1341,2004
+BOM19B11,19B,Picea engelmannii,live,460578,4226582,3204,aspen,1341,2004
+BOM19B40,19B,Picea engelmannii,log,460494,4226548,3204,aspen,1341,2004
+BOM19B41,19B,Picea engelmannii,snag,460463,4226598,3204,aspen,1341,2004
+BOM19B42,19B,Picea engelmannii,log,460509,4226539,3204,aspen,1341,2004
+BOM19B43,19B,Picea engelmannii,log,460501,4226545,3204,aspen,1341,2004
+BOM19B44,19B,Picea engelmannii,snag,460576,4226609,3204,aspen,1341,2004
+BOM19A12,19A,Picea engelmannii,live,460011,4226502,3348,spruce-fir,1341,2004
+BOM20A41,20A,Picea engelmannii,log,459665,4225718,3365,spruce-fir,1341,2004
+BOM20A42,20A,Picea engelmannii,stump,460077,4226219,3365,spruce-fir,1341,2004
+BOM20B02,20B,Picea engelmannii,snag,460494,4225995,3377,spruce-fir,1341,2004
+BOM20B12,20B,Picea engelmannii,log,460504,4225997,3377,spruce-fir,1341,2004
+BOM20B40,20B,Picea engelmannii,snag,460500,4226000,3377,spruce-fir,1341,2004
+BOM20B41,20B,Picea engelmannii,snag,460499,4225978,3377,spruce-fir,1341,2004
+BOM20B42,20B,Picea engelmannii,snag,460514,4226047,3377,spruce-fir,1341,2004
+BOM20B43,20B,Picea engelmannii,log,460511,4226033,3377,spruce-fir,1341,2004
